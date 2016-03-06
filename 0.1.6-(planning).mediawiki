@@ -3,4 +3,9 @@ To implement:
 ** User list (last name, first name, etc.)
 ** Application logon
 *** Able to filter by application, master codes, etc.
+* Delete records
+** Job Titles that no longer are in use
+** Don't want to delete users
+*** Handy to keep a record of all past users
+*** Need to make sure there's an active/inactive status column in users table
 May be pushed to a later version. Need to implement access changes and terminations first.
