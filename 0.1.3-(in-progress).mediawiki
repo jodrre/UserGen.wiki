@@ -1,0 +1,13 @@
+Focus primarily in these first early versions is for new user generation. Future versions will include access changes and terminations, will be able to easily build off the new user functions.
+
+* The front-end is working as expected.
+** Tests of new users and different requirements are successful (custom job codes)
+* 0.1.3 is mostly for the inclusion of a back-end.
+Hopes for 0.1.3:
+* Page that displays users that don't have all their accounts set up
+** May need to mark on the application the person that manages if not IT (accounting or HR-specific apps that IT has no access to)
+*** Perhaps once all the IT-managed applications are marked as complete, notifications are sent to the appropriate people with user info at the same time user/manager receives their temporary credentials
+** Perhaps a middle-page (interstitial? is that the word) that has the user info, and a button next to each application row that needs to be set up
+** Maybe not in the 0.1.3 release, but being able to edit the user's application information may be helpful
+
+Overall goal for this project is to allow IT to get ahead of the game (no more surprise user requests that need to be done immediately, give us some time in case something comes up). Secondary goal of this project is to make quarterly account audits easier, and be able to quickly determine past users and their access levels (in case the position is vacant for longer than 90 days, will be able to recreate appropriate access levels)
