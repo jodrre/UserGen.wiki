@@ -1,3 +1,6 @@
 * Added PHPMailer into the project.
 ** Will allow greater flexibility (and hopefully portability) when moved to a production environment
 ** Allows for more complex emails to be sent, which is a requirement of the nature of the app
+* An error would occur when selecting "Other" for job title (job title is different than one that has been input)
+** App list would not generate because a valid job code did not exist ('OTHER' vs. a row)
+** Created new column in user table, the job title is passed and stored (will allow for later editing), job id is set to 0 when custom (user_job column is required not null)
