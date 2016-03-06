@@ -1,0 +1,5 @@
+This version will implement access terminations
+* Email the manager (and perhaps HR, too?) to confirm
+* Mark user as inactive
+* Need to figure out how to get a checklist kind of thing to ensure personal drives and all accounts are disabled.
+** Perhaps be able to differentiate for accounts that are disabled as part of the term process and then delete 30 days later.
