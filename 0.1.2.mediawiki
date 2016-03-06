@@ -1,0 +1,3 @@
+* Added PHPMailer into the project.
+** Will allow greater flexibility (and hopefully portability) when moved to a production environment
+** Allows for more complex emails to be sent, which is a requirement of the nature of the app
