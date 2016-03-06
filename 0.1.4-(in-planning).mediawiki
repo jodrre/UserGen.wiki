@@ -1,0 +1,8 @@
+This version will implement access changes
+* Needs to be able to read the current user permissions from all tables
+** List of apps, distros, drives, etc.
+* Upon submitting changes show side-by-side the previous access and new access and ask to confirm
+** Will also email manager to confirm access is approved.
+** Perhaps highlight changes? 
+*** This may have to be in a later version
+*** Similar to how Git shows changes. Red highlight permissions going away, green for new ones.
