@@ -10,7 +10,6 @@ Hopes for 0.1.3:
 ** Perhaps a middle-page (interstitial? is that the word) that has the user info, and a button next to each application row that needs to be set up
 ** Maybe not in the 0.1.3 release, but being able to edit the user's application information may be helpful
 
-Overall goal for this project is to allow IT to get ahead of the game (no more surprise user requests that need to be done immediately, give us some time in case something comes up). Secondary goal of this project is to make quarterly account audits easier, and be able to quickly determine past users and their access levels (in case the position is vacant for longer than 90 days, will be able to recreate appropriate access levels)
 
 What has changed in this version:
 * back_users.php
